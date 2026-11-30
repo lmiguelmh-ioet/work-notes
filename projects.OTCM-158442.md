@@ -3,7 +3,7 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158442
 - **RICE**: — (no RICE; OIC track of the MCP epic OTCM-158710)
 - **Repos**: monocle-mcp
-- **Status** (as of 2026-11-27): In flight — #21, #22 and #31 merged; #27 open off-stack; stack #39 open seven deep: #24 → #35 → #37 → #38 → #40 → #41 → #42. Plan rows 1–9 shipped; row 10 (activity-stream tool) waits on the live S2 probe
+- **Status** (as of 2026-11-30): In flight — #21, #22 and #31 merged; #27 open off-stack; stack #39 open seven deep: #24 → #35 → #37 → #38 → #40 → #41 → #42. Plan rows 1–9 shipped; row 10 (activity-stream tool) waits on the live S2 probe. **Live E2E passed 2026-11-30**: client `oictest2_mcp_test` registered on the a7fa stripe; login + tool calls green as the user's own identity on oictest2.
 - **Plan**: [tickets/OTCM-158442/plan.md](../tickets/OTCM-158442/plan.md)
 
 ## Outcome
@@ -33,7 +33,7 @@
 2. Read-only tools only; first phase is the 7 monitoring reads + `oic_auth_status` (user, chat, 2026-11-18).
 3. Memory-only encrypted session; no durable store, no refresh token (user, chat, 2026-11-18).
 4. Hosted; the callback is a new URL on the existing FastAPI app (user, chat, 2026-11-18).
-5. Reuse the spike's public PKCE client `WP-OTCM-151549-SPIKE-CLI` on the dev1 stripe (user, chat, 2026-11-18).
+5. Reuse the spike's public PKCE client `WP-OTCM-151549-SPIKE-CLI` on the dev1 stripe (user, chat, 2026-11-18). **Superseded 2026-11-30**: the dev1 domain serves no OIC resource (Tony, 11-27), so a sibling client `oictest2_mcp_test` (`48fcce9b…`) was registered on the a7fa stripe that serves oictest2 — same public-PKCE shape, oictest2 resource only.
 
 ### Design decisions (ours)
 
@@ -53,6 +53,7 @@
 ## Evidence
 
 - Live probe 2026-11-27 (oictest2, stage OAuth client on the a7fa stripe): all six OIC tools, 19 calls green; captures at `/tmp/oic_live_test/` (integrations, monitoring, errors — all camelCase). Details in `tickets/OTCM-158442/monday_oic_registration_prep.md`. QA scenarios S1–S13 run post-implementation; S7's evidence is PR 3's ADA/BOB full-flow unit tests.
+- Live E2E 2026-11-30 (per-user client `oictest2_mcp_test` on the a7fa stripe): auth-code + PKCE login through the app with the real Okta sign-in, signed-in page `aud` = oictest2 hosts + design-time host; `oic_auth_status` authenticated; `oic_list_integrations` returned 3 of 317 as `ext.lmamani@warbyparker.com`. Session record in `tickets/OTCM-158442/monday_oic_registration_prep.md`. The Cloudflare Access layer was substituted by a /tmp fixed-user harness (local login is PR #27's scope); IDCS/Okta/OIC all live.
 
 ## Test data
 
@@ -60,9 +61,9 @@
 
 ## Open items
 
-- Q7 — spike client needs the OIC scope + this app's redirect URIs; ask drafted at `tickets/OTCM-158442/tony_message_idcs.md`, awaiting Tony's reply. Blocks the dev manual run and stage, not PRs.
+- Q7 — RESOLVED 2026-11-30, superseded: the dev1 domain serves no OIC resource, so instead of extending the spike client, Tony registered the sibling client `oictest2_mcp_test` on the a7fa stripe (session record in `monday_oic_registration_prep.md`); dev.yml carries the domain, client id and scope (uncommitted on #42's branch).
 - Q8 — stage Access app + hostname (OTCM-158707 track); also owns the replica-affinity pin.
-- **Local E2E with real Okta tokens** (user, 2026-11-26): run the full stack locally against the real Access app + real IDCS — needs a local config carrying the real stage Access AUD and the IDCS client, and a real sign-in through `/oauth/login`. Being scoped now.
+- **Local E2E with real Okta tokens** (user, 2026-11-26): DONE 2026-11-30 for IDCS/Okta/OIC — real sign-in through `/oauth/login` + live tool calls, via a /tmp fixed-user harness. The remaining slice (a supported local path through the real Access layer) is PR #27's dev-only entry point, open off-stack.
 - PR 3 ([#24](https://github.com/WarbyParker/monocle-mcp/pull/24)), PR 4 ([#27](https://github.com/WarbyParker/monocle-mcp/pull/27), off-stack) and stack #39 ([#24](https://github.com/WarbyParker/monocle-mcp/pull/24) → [#35](https://github.com/WarbyParker/monocle-mcp/pull/35) → [#37](https://github.com/WarbyParker/monocle-mcp/pull/37) → [#38](https://github.com/WarbyParker/monocle-mcp/pull/38) → [#40](https://github.com/WarbyParker/monocle-mcp/pull/40) → [#41](https://github.com/WarbyParker/monocle-mcp/pull/41)) all open, awaiting review.
 - Row 10: `oic_get_instance_activity_stream` after the live S2 probe (the probe still owes the activity-stream shape, name-filter semantics and `expand=connection`; the casing question is settled — camelCase-only, kebab aliases dropped).
 
