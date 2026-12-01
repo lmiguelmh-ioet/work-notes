@@ -3,7 +3,7 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158442
 - **RICE**: — (no RICE; OIC track of the MCP epic OTCM-158710)
 - **Repos**: monocle-mcp
-- **Status** (as of 2026-11-30): In flight — #21, #22 and #31 merged; #27 open off-stack; stack #39 open seven deep: #24 → #35 → #37 → #38 → #40 → #41 → #42. Plan rows 1–9 shipped; row 10 (activity-stream tool) waits on the live S2 probe. **Live E2E passed 2026-11-30**: client `oictest2_mcp_test` registered on the a7fa stripe; login + tool calls green as the user's own identity on oictest2.
+- **Status** (as of 2026-11-30): In flight — #21, #22 and #31 merged; #27 open off-stack; stack #39 open seven deep: #24 → #35 → #37 → #38 → #40 → #41 → #42. Plan rows 1–9 shipped; row 10 (activity-stream tool) waits on the live S2 probe. **Live E2E passed 2026-11-30**: client `oictest2_mcp_test` registered on the a7fa stripe; login + tool calls green as the user's own identity on oictest2. **Security alignment**: PR A #43 open; B (client header), C (audit line), D (kill switch) queued.
 - **Plan**: [tickets/OTCM-158442/plan.md](../tickets/OTCM-158442/plan.md)
 
 ## Outcome
@@ -24,6 +24,7 @@
 - PR [#40](https://github.com/WarbyParker/monocle-mcp/pull/40) — OIC auth and inventory tools (PR 8) — OPEN. `oic_auth_status` (session read only), `oic_list_integrations`, `oic_get_integration` + `Sessions` Protocol and `Clients.oic_host`. Panel triage applied 10 findings; commit `12e3e83`, +870/−16 over 12 files.
 - PR [#41](https://github.com/WarbyParker/monocle-mcp/pull/41) — monitoring and error tools (PR 9) — OPEN, tip `22a9674` force-pushed 2026-11-27. `oic_list_monitoring_instances`, `oic_get_monitoring_instance`, `oic_list_errors`, `oic_get_error` + shared `_oic_monitoring.py` wire models (camelCase-only since the live probe). 2-seat panel pre-commit (record `monocle-mcp/tmp/pr9_review/triage_plan.yaml`), then three light-review rounds over the amended diff (records `monocle-mcp/tmp/pr41_42_push_review/triage_plan{,_r2,_r3}.yaml`): totals prefer `totalRecordsCount` over the page-capped `totalResults`, 10000-cap hedges, nullable error status from the live errors shape, kebab aliases dropped per independent verification. 797 tests, 100% coverage.
 - PR [#42](https://github.com/WarbyParker/monocle-mcp/pull/42) — registered callback port + signed-in page polish — OPEN, tip `975f4ee` force-pushed 2026-11-27 (7 commits rebased onto #41's `22a9674`). Signed-in page renders from a Jinja2 template with token details and fixed multi-value rows; `WP_ORACLE_REDIRECT_URI` override; OIC requests routed through a configured instance; dev config points at oictest2's design-time endpoint; auth status shows the OIC instance.
+- PR [#43](https://github.com/WarbyParker/monocle-mcp/pull/43) — security alignment PR A: machine-caller refusal — OPEN 2026-11-30 (commit `d1803b5` off main, independent of stack #39). The Access verifier refuses any JWT with a `common_name` claim after signature verification and before expiry/audience validation; the middleware answers a distinct 401 and logs `machine_caller` at INFO. Two light-review rounds (5+5 panel seats, 2 persona triage seats; 3 findings implemented: guide catch-all wording, expired-token pin + precedence clause, true check-order wording; 2 risks accepted per NEED rule, conjunction refusal upheld twice). 519 unit tests + 1 xfailed, 100% coverage green.
 
 ## Decisions
 
@@ -49,6 +50,7 @@
 10. The single physical stack model: one chain #24 → #35 → #37 → #38 → #40 → #41 (GitHub stack #39), not absorb-the-conflict; each lower squash-merge is followed by merging `origin/main` into the branch above (user, chat, 2026-11-25).
 11. `oic_get_instance_activity_stream` deferred to plan row 10: the docs deprecate `activityStream` and give `activityStreamDetails` no schema, so the payload shape must be observed on the live S2 probe before the model is written (user, chat, 2026-11-26 — "option A"). The same probe narrows the `_oic_monitoring.py` kebab/camel `AliasChoices`, the errors envelope's `total-records-count`, the name-filter semantics and `expand=connection`.
 12. The live probe narrowed the wire casing: OIC monitoring/errors answers are camelCase-only (integrations, monitoring and errors captures), so the kebab `AliasChoices` were dropped from `_oic_monitoring.py` despite the kebab docs; an independent reviewer re-derived the same call from the captures and the public docs (user, chat, 2026-11-27).
+13. The MCP security-alignment followups ship as four PRs under OTCM-158442 with no new Jira tickets: A machine-caller refusal, B enterprise-client header (log-only), C audit line per tool call (depends on B), D kill switch (user, chat, 2026-11-30; sequence in `tickets/OTCM-158442/mcp_security_alignment.md`).
 
 ## Evidence
 
@@ -66,6 +68,7 @@
 - **Local E2E with real Okta tokens** (user, 2026-11-26): DONE 2026-11-30 for IDCS/Okta/OIC — real sign-in through `/oauth/login` + live tool calls, via a /tmp fixed-user harness. The remaining slice (a supported local path through the real Access layer) is PR #27's dev-only entry point, open off-stack.
 - PR 3 ([#24](https://github.com/WarbyParker/monocle-mcp/pull/24)), PR 4 ([#27](https://github.com/WarbyParker/monocle-mcp/pull/27), off-stack) and stack #39 ([#24](https://github.com/WarbyParker/monocle-mcp/pull/24) → [#35](https://github.com/WarbyParker/monocle-mcp/pull/35) → [#37](https://github.com/WarbyParker/monocle-mcp/pull/37) → [#38](https://github.com/WarbyParker/monocle-mcp/pull/38) → [#40](https://github.com/WarbyParker/monocle-mcp/pull/40) → [#41](https://github.com/WarbyParker/monocle-mcp/pull/41)) all open, awaiting review.
 - Row 10: `oic_get_instance_activity_stream` after the live S2 probe (the probe still owes the activity-stream shape, name-filter semantics and `expand=connection`; the casing question is settled — camelCase-only, kebab aliases dropped).
+- Security alignment: PR A ([#43](https://github.com/WarbyParker/monocle-mcp/pull/43)) open awaiting review; PRs B, C, D not started — B is next (spec `tickets/OTCM-158442/ticket_draft_enterprise_client_header.md`).
 
 ## Artifacts
 
