@@ -14,8 +14,8 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 ## OTCM-158835 – RMCS-I-3003: Oracle production values for the RMCS callback URL and contracted-loss item
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158835
 - **RICE**: RMCS-I-3003
-- **Dates**: 2026-12-01 → —
-- **Outcome**: In flight — item half verified done in PROD (49000008, 17 identical orgs; PR #2940); evidence comment 994561 posted 2026-12-01. Callback-URL half blocked on the Oracle team deploying `WP_VALI_CUST_CONT_SOUR_DATA_CALL` to prod OIC (prod probe 404); inert until the RMCS-I-3003 prod migration.
+- **Dates**: 2026-12-01 → 2026-12-02
+- **Outcome**: Done 2026-12-02 — both halves evidenced: prod contracted-loss item 49000008 verified (comment 994561); prod callback URL merged (PR #3009, prod effect pending next tag deploy) and the listener verified live (comment 995074, PR #1242). ESS end-to-end POST bounded to Gate 3 (2026-12-10).
 - **Notes**: [projects.RMCS-I-3003.OTCM-158835](projects.RMCS-I-3003.OTCM-158835.md)
 
 ## OTCM-160175 – RMCS-I-3001: Identify Customer Contracts with Create Accounting = Yes
@@ -138,8 +138,8 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 ## OTCM-143188 – AR-I-3018: cap credit memos at the invoice balance
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-143188
 - **RICE**: AR-I-3018
-- **Dates**: 2026-10-12 → —
-- **Outcome**: In flight — shipped in #2730/#2731/#2732/#2746/#2747/#2772, stage-verified on vstage388 (8/8 Pass, evidence in Jira comment 971417); awaiting QA closure. **#1134** reached main 2026-11-24 inside the #1064 squash `739b71f9`. **#1136** merged the same day (`3e2ce177`). The prod OIC import of `01.01.0000` was done 2026-11-25, and the prod schedule was enabled 2026-11-30 (first fire 2026-12-01 04:00 UTC). **First prod runs verified clean** the same night: both flows read the bookmark FROM = 00:05:00, 0 rows, 200/201, no OEH tickets. AR-I-3019 went live alongside, first run clean.
+- **Dates**: 2026-10-12 → 2026-12-02
+- **Outcome**: **CLOSED (Jira Done 2026-10-21)** — shipped in #2730/#2731/#2732/#2746/#2747/#2772, stage-verified on vstage388 (8/8 Pass, evidence in Jira comment 971417). **#1134** reached main 2026-11-24 inside the #1064 squash `739b71f9`; **#1136** merged the same day (`3e2ce177`). The prod OIC import of `01.01.0000` was done 2026-11-25, and the **prod schedule was enabled 2026-11-30** (first fire 2026-12-01 04:00 UTC, bookmark flooring the first window at Dec 1 midnight UTC). First ~36h verified clean: 412 runs, all 200/201, all counters zero, no business errors or warnings. AR-I-3019 went live alongside. Ticket file frozen 2026-12-02.
 - **Notes**: [projects.AR-I-3018.OTCM-143188](projects.AR-I-3018.OTCM-143188.md)
 
 ## OTCM-139198 – retire IN-I-2019L / FEDEX_LEGACY
