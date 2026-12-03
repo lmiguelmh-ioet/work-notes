@@ -19,10 +19,10 @@ todos:
     status: completed
   - id: catalog
     content: "Paired .xdm.catalog re-export from dev1 BIP UI (USER STEP) + embedded-SQL byte-match verification"
-    status: pending
+    status: completed
   - id: prs
     content: "Open the two code PRs (oic-cloud stacked on #1211; monocle off main) with deploy-sequencing notes; QA evidence comment on OTCM-160640"
-    status: pending
+    status: completed
 isProject: false
 ---
 

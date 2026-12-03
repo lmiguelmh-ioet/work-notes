@@ -11,6 +11,13 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OTCM-160640 – RMCS-I-3001: Sub-day PoD window parameters (time-capable DM masks + ISO monocle format)
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-160640
+- **RICE**: RMCS-I-3001
+- **Dates**: 2026-12-02 → 2026-12-03
+- **Outcome**: Done 2026-12-03 — PoD windows time-capable end to end on dev1/TEST: 35 contiguous 30-min scheduled runs, 38/38 HTTP 204, all six FBDI imports SUCCEEDED (Run Evidence comment 995621 + 12 attachments). PRs #1246 (stacked in #1182) + #3013 stay open and merge at PROD promotion.
+- **Notes**: [projects.RMCS-I-3001.OTCM-160640](projects.RMCS-I-3001.OTCM-160640.md)
+
 ## OTCM-158835 – RMCS-I-3003: Oracle production values for the RMCS callback URL and contracted-loss item
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158835
 - **RICE**: RMCS-I-3003
