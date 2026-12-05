@@ -11,6 +11,20 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OTCM-161322 – RMCS-I-3001: PoD for exchange lines on WP_B2C_RETURN orders (6 FSD return-flow pairs)
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
+- **RICE**: RMCS-I-3001
+- **Dates**: 2026-12-04 → —
+- **Outcome**: PR #1257 open (stacked on #1255): exchange lines on WP_B2C_RETURN orders get PoD on their own contracts; final DM byte-verified live on dev1 + TEST, A/B zero-regression (36 rows, 0 old-only).
+- **Notes**: [projects.RMCS-I-3001.OTCM-161322](projects.RMCS-I-3001.OTCM-161322.md)
+
+## OTCM-161091 – RMCS-I-3001: PoD warranty-replacement linkage re-key + contract-end EFF at replacement delivery
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161091
+- **RICE**: RMCS-I-3001
+- **Dates**: 2026-12-03 → —
+- **Outcome**: The PoD report now finds warranty replacements on live orders (was keyed on the dead REFERENCE_LINE_ID); amended DM live on dev1 + test with byte-identical regression.
+- **Notes**: [projects.RMCS-I-3001.OTCM-161091](projects.RMCS-I-3001.OTCM-161091.md)
+
 ## OTCM-160640 – RMCS-I-3001: Sub-day PoD window parameters (time-capable DM masks + ISO monocle format)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-160640
 - **RICE**: RMCS-I-3001
