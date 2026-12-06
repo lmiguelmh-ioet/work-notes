@@ -3,7 +3,7 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
 - **Repos**: oracle-integration-cloud
-- **Status** (as of 2026-12-05): PR open; final DM live + byte-verified on dev1 + TEST
+- **Status** (as of 2026-12-05): PR open; QA evidence complete on TEST/dev1 (comment 996867, v2 drafted); final DM live + byte-verified on dev1 + TEST
 - **Plan**: oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored)
 
 ## Outcome
@@ -11,7 +11,8 @@
 - Exchange lines on WP_B2C_RETURN orders now get PoD rows on their own new RMCS contracts. The report gated every extract arm on the four forward order types.
 - The change covers the six FSD return-flow pairs: WP_B2C (delivery), WP_TAKEAWAY (fulfillment), WP_CPU (pickup-task completion), WP_PAID_EXPEDITE (first delivered exchange/buy line), WP_AI_WARRANTY (warranty forward flow on the exchange contract), WP_WARRANTY_RETURN (unchanged).
 - The functional-reported gap (TRJY4X009S, zero PoD on processed exchange contracts) closes on TEST: the six provided orders plus the warranty fixtures load 29 new PoD rows.
-- WP_CPU and WP_PAID_EXPEDITE ship code-complete. No WP_CPU line exists on TEST and the expedite fixture awaits delivery confirmation; both verify on functional's fixtures post-merge.
+- WP_PAID_EXPEDITE verified end-to-end on TEST 2026-12-05: delivery confirmed by functional, contract created order-scoped (RMCS-I-3003), 3 PoD sublines CREATE_ASE_PROCESSED on TP46T5G015 lines 3/5/9 at 2026-12-05.
+- WP_CPU verified at extract level on functional's fixtures: TR87WAG1JK emits 5 PoD rows at pickup completion through the pre-existing forward (WP_B2C_CPU, PICKUP_TASK) arm; TR9EEC01ZF correctly emits 0 until its pickup task completes. The shipped (WP_B2C_RETURN, WP_CPU) rule never matches a live order — functional confirmed CPU exchanges keep the WP_B2C_CPU type.
 
 ## What shipped
 
@@ -28,6 +29,7 @@
 4. Paid expedite's first-delivered pool counts exchange/buy lines only, never return-side lines — Aruna, same thread.
 5. A warranty line on the exchange's new contract is a brand-new warranty: own .1/.2/.3 splits, end date = exchange item PoD + 365 — Aruna, same thread.
 6. Fixtures for WP_TAKEAWAY / WP_CPU / WP_PAID_EXPEDITE / warranty-on-exchange: functional creates them — Aruna, same thread.
+7. A (WP_B2C_RETURN, WP_CPU) order cannot occur: CPU exchanges keep the WP_B2C_CPU order type, so CPU pickup dating runs through the pre-existing forward arm and the shipped rule for the pair is inert by design — Aruna, Slack thread, 2026-12-05.
 
 ### Design decisions (ours)
 
@@ -43,20 +45,22 @@
 - 2026-12-05, TEST, 17-order list: baseline (161091 text) 7 rows; round-1 text 36 rows (7 identical, 0 value diffs, 0 old-only, 29 new-only); final text re-run BYTE-IDENTICAL to round-1 (11.7 s / 16.3 s vs 17.4 s baseline).
 - 2026-12-05, dev1, both order lists: 0 rows on pristine and final text, byte-identical, clean exits — no reachable mixed-type covered family on dev1.
 - Probe suite on the final text: main arm 20 rows, covered chain 329 rows (3/3 byte-stable), warranty 8 pod + 2 U rows, expedite clean zero; trap probes: mixed → ORA-01722, NULL-mixed → ORA-01722, homogeneous → pass, incomplete → silent, canceled-mixed → pass with the live member's type.
-- Master evidence file: /tmp/otcm161322_r2/evidence.md (scratch); Jira evidence comment: pending.
+- 2026-12-05/06, TEST + dev1, QA runs through the production entry points: S1 (10 exchange orders) 19 sublines CREATE_ASE_PROCESSED, ESS 128324760; S2 (2 warranty fixtures) 8 sublines CREATE_ASE_PROCESSED + 2 U rows UPDATE_PROCESSED (end 2027-12-04), ESS 128327386; S3 exact re-run 0 rows (idempotent); S4 controls 0; S5 dev1 clean; CC order-scoped RMCS-I-3003 for TP46T5G015 (ESS 128327474/128327477, 6 contract lines PROCESSED); S6 expedite PoD 3 sublines CREATE_ASE_PROCESSED, ESS 128327536.
+- Evidence pack: tickets/OTCM-161322/evidence_pack/run_20261205/ (payloads, traces, ESS jsons, q0–q18, report extracts). Jira evidence comment: 996867 posted 2026-12-05; v2 draft (adds CC/S6/CPU) at oracle-integration-cloud/tmp/otcm161322_qa_evidence_comment.md.
+- Master evidence file: /tmp/otcm161322_r2/evidence.md (scratch).
 
 ## Test data
 
 - TEST exchanges: TPPPE2G0YX, TPJA2GG01P, TPRWKSG0ZM, TPPJYTG0CK, TRKDAYG0Q7, TRK6KQ00ZJ, TRK07WG11E, TR9YKZG0EB; replacements TRHMP8008C, TRJY4X009S (originals TPZFMY01GV, TRHX3FG14B); control TRJY15G05H (WP_B2C_RETURN, no exchange).
-- TEST warranty fixtures: TRK0D3G1F8, TPHDA8403Q, TPTB47G0CE (WP_B2C), TPVKQ0G06R (WP_B2C expedite); expedite fixture TP46T5G015 (delivery unconfirmed).
+- TEST warranty fixtures: TRK0D3G1F8, TPHDA8403Q, TPTB47G0CE (WP_B2C), TPVKQ0G06R (WP_B2C expedite); expedite fixture TP46T5G015 (delivery confirmed 2026-12-05; contract + PoD loaded this run).
+- TEST CPU fixtures (functional-created 2026-12-05): original TR87WAG1JK (pickup completed 2026-11-26) and exchange TR9EEC01ZF (pickup NOT_STARTED), both WP_B2C_CPU.
 - rmcs-test-data skill for the fixture conventions.
 
 ## Open items
 
-- Jira QA evidence comment — gathering per the jira-qa-evidence skill; runs enter through the production endpoint (stage Lambda → TEST, ott → dev1).
-- AC3 WP_CPU fixture — blocked on functional (no WP_CPU line exists on TEST).
-- AC4 expedite fixture TP46T5G015 — blocked on delivery confirmation (functional).
-- AC9 post-deploy order-scoped run on TEST — after merge/promotion; loads missing PoD for the six orders and any other closed WP_B2C_RETURN contracts.
+- QA comment v2 — drafted (adds CC/S6/CPU; AC3/AC4 boundaries closed); posting decision (edit 996867 vs follow-up) and the attachment uploads (13 files from the evidence pack) are the user's.
+- Aruna reply — drafted and adversarially reviewed (3003 done; CPU findings; her 11 orders processed 2026-12-05); user to send.
+- TR9EEC01ZF — emits its PoD rows once functional completes its "Pending Customer Pick Up" task.
 - Playground cleanup: two TMP_LM* TEST catalog objects — after QA, separate confirmation.
 - PR review → merge → prod promotion (stack promotes in order).
 

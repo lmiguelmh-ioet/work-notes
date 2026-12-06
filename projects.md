@@ -15,7 +15,7 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
 - **Dates**: 2026-12-04 → —
-- **Outcome**: PR #1257 open (stacked on #1255): exchange lines on WP_B2C_RETURN orders get PoD on their own contracts; final DM byte-verified live on dev1 + TEST, A/B zero-regression (36 rows, 0 old-only).
+- **Outcome**: PR #1257 open (stacked on #1255): exchange lines on WP_B2C_RETURN orders get PoD on their own contracts; QA evidence complete on TEST/dev1 (comment 996867 — 19 exchange + 10 warranty + 3 expedite PoD rows loaded, all ACs verified; v2 drafted).
 - **Notes**: [projects.RMCS-I-3001.OTCM-161322](projects.RMCS-I-3001.OTCM-161322.md)
 
 ## OTCM-161091 – RMCS-I-3001: PoD warranty-replacement linkage re-key + contract-end EFF at replacement delivery
