@@ -39,6 +39,13 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 - **Outcome**: Done 2026-12-02 — both halves evidenced: prod contracted-loss item 49000008 verified (comment 994561); prod callback URL merged (PR #3009, prod effect pending next tag deploy) and the listener verified live (comment 995074, PR #1242). ESS end-to-end POST bounded to Gate 3 (2026-12-10).
 - **Notes**: [projects.RMCS-I-3003.OTCM-158835](projects.RMCS-I-3003.OTCM-158835.md)
 
+## OTCM-160098 – In-Transit Aging Report: qty fix (Total = Qty × Unit Cost) + working item parameters
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-160098
+- **RICE**: — (no RICE; BIP WP In-Transit Aging Report, SCM/Costing)
+- **Dates**: 2026-11-30 → 2026-12-07
+- **Outcome**: Done 2026-12-07 (Jira) — quantities corrected on prod (summed per shipment line; AI Frames ties 1,078 units / $327,387 for Oct-26); Item Catalog/Category/Class parameters work (two broken LOVs repaired in the same update); UAT passed (comment 996869), promoted to Published 2026-12-07.
+- **Notes**: [projects.OTCM-160098](projects.OTCM-160098.md)
+
 ## OTCM-160175 – RMCS-I-3001: Identify Customer Contracts with Create Accounting = Yes
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-160175
 - **RICE**: RMCS-I-3001

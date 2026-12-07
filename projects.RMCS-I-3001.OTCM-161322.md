@@ -3,7 +3,7 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
 - **Repos**: oracle-integration-cloud
-- **Status** (as of 2026-12-05): PR open; QA evidence complete on TEST/dev1 (comment 996867, v2 drafted); final DM live + byte-verified on dev1 + TEST
+- **Status** (as of 2026-12-07): PR #1257 updated with the QC-guard hardening (880d23f0); QA evidence complete on TEST/dev1 (comment 996867, v2 drafted); hardening refresh posted (comment 997050); final DM (101,479 B) live + byte-verified on dev1 + TEST
 - **Plan**: oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored)
 
 ## Outcome
@@ -16,8 +16,8 @@
 
 ## What shipped
 
-- PR [#1257](https://github.com/WarbyParker/oracle-integration-cloud/pull/1257) — OPEN, stacked on #1255 in stack [#1182](https://github.com/WarbyParker/oracle-integration-cloud/stack/1182). One commit: c883169e (DM `.sql` + paired `.xdm.catalog` re-export from dev1, byte-verified).
-- Manual DM deploys on 2026-12-05: round-1 text → TEST (06:41); final text (100,892 B) → TEST (07:15) and dev1 (11:37) after a pristine restore. Every upload byte-verified against the repo `.sql` on its pod. Prod goes by the normal promotion.
+- PR [#1257](https://github.com/WarbyParker/oracle-integration-cloud/pull/1257) — OPEN, stacked on #1255 in stack [#1182](https://github.com/WarbyParker/oracle-integration-cloud/stack/1182). Two commits: c883169e (DM `.sql` + paired `.xdm.catalog` re-export from dev1, byte-verified) and 880d23f0 (QC-guard hardening + paired re-export, byte-verified).
+- Manual DM deploys on 2026-12-05: round-1 text → TEST (06:41); final text (100,892 B) → TEST (07:15) and dev1 (11:37) after a pristine restore. Every upload byte-verified against the repo `.sql` on its pod. Hardened text (101,479 B) → dev1 and TEST on 2026-12-07, byte-verified on both. Prod goes by the normal promotion.
 
 ## Decisions
 
@@ -36,7 +36,7 @@
 1. One mapping CTE (`return_exchange_line_rules`) pairs the three covered exchange line types with their date sources; derived rule CTEs resolve per line on return orders. Unpaired or NULL types match no rule row and never emit (fail-closed).
 2. Both forward rule CTEs carry a correlated `NOT EXISTS` no-op guard so a later WP_B2C_RETURN addition to the forward rules cannot double-resolve a line.
 3. The covered-family trap aborts the run (ORA-01722) when a warranty family's live members disagree on line type; canceled members are excluded from the count and the family type.
-4. The QC-fail replacement pool admits a return-order carrier only when its EFF names another return order (an exchange original).
+4. The QC-fail replacement pool admits a return-order carrier only when its EFF names WP_B2C_RETURN orders exclusively (exchange originals); the same number on any live non-WP_B2C_RETURN header keeps it out.
 5. A MATERIALIZE hint on the covered chain was applied, then reverted on evidence: it perturbed analytic tie-breaks (same text, different rows across runs). The unhinted text is byte-stable across three runs.
 6. The `.xdm.catalog` was re-exported from dev1, matching previous DM changes; both pods carried the byte-identical final text (user decision 2026-12-05).
 
@@ -46,6 +46,7 @@
 - 2026-12-05, dev1, both order lists: 0 rows on pristine and final text, byte-identical, clean exits — no reachable mixed-type covered family on dev1.
 - Probe suite on the final text: main arm 20 rows, covered chain 329 rows (3/3 byte-stable), warranty 8 pod + 2 U rows, expedite clean zero; trap probes: mixed → ORA-01722, NULL-mixed → ORA-01722, homogeneous → pass, incomplete → silent, canceled-mixed → pass with the live member's type.
 - 2026-12-05/06, TEST + dev1, QA runs through the production entry points: S1 (10 exchange orders) 19 sublines CREATE_ASE_PROCESSED, ESS 128324760; S2 (2 warranty fixtures) 8 sublines CREATE_ASE_PROCESSED + 2 U rows UPDATE_PROCESSED (end 2027-12-04), ESS 128327386; S3 exact re-run 0 rows (idempotent); S4 controls 0; S5 dev1 clean; CC order-scoped RMCS-I-3003 for TP46T5G015 (ESS 128327474/128327477, 6 contract lines PROCESSED); S6 expedite PoD 3 sublines CREATE_ASE_PROCESSED, ESS 128327536.
+- 2026-12-07, post-hardening refresh (880d23f0, 101,479 B): collision probe zero cross-type order numbers on TEST + dev1 at verification time; guard-chain A/B (verbatim `order_type_rules`→`qc_fail_replacements`, c883169e vs hardened) TEST 14≡14 / dev1 3≡3, 0 old-only / 0 new-only / 0 value-diffs; Jira refresh comment 997050.
 - Evidence pack: tickets/OTCM-161322/evidence_pack/run_20261205/ (payloads, traces, ESS jsons, q0–q18, report extracts). Jira evidence comment: 996867 posted 2026-12-05; v2 draft (adds CC/S6/CPU) at oracle-integration-cloud/tmp/otcm161322_qa_evidence_comment.md.
 - Master evidence file: /tmp/otcm161322_r2/evidence.md (scratch).
 
