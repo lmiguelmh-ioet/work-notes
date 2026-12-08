@@ -11,6 +11,13 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OTCM-161531 – OM-I-3015: skip SF orders for EasyPost tracking numbers and purge their table rows
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161531
+- **RICE**: OM-I-3015
+- **Dates**: 2026-12-07 → —
+- **Outcome**: SF orders no longer get tracking references (PRs #3036 + #3037, live on prod v1.0.51); the prod table is cleaned — 146,389 SF rows deleted, zero failures, 11 OMG rows untouched. PR #3042 (stale-PENDING skip) open.
+- **Notes**: [projects.OM-I-3015.OTCM-161531](projects.OM-I-3015.OTCM-161531.md)
+
 ## OTCM-161322 – RMCS-I-3001: PoD for exchange lines on WP_B2C_RETURN orders (6 FSD return-flow pairs)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
