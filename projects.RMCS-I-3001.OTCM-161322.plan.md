@@ -154,3 +154,6 @@ round3:
     - "DONE 2026-12-05: .xdm.catalog re-export (C3) — user exported from dev1 per house precedent (both pods byte-identical); embedded SQL byte-verified == repo .sql; envelope churn = LastModifiedTime only; placed in repo; R2-6 sentence added"
     - "DONE 2026-12-05: commit c883169e -> push -> PR #1257 opened (base = #1255 branch) -> body finalized (stack #1257, label box) -> #1255 forward link + 8-layer count -> gh stack link 1105..1257 (stack #1182) -> enhancement label applied"
     - "QA evidence comment; playground cleanup (separate confirmation); notes wrap-up"
+
+closure:
+  - "TICKET CLOSED 2026-12-10 — Jira Done by QA (16:09 ET). Run Evidence v2 comment 999857 + 19 attachments posted. Playground TMP_LM* cleanup stays deferred (separate confirmation). PRs #1255/#1257 (stack #1182) stay open and merge at PROD promotion. Notes and plan frozen."

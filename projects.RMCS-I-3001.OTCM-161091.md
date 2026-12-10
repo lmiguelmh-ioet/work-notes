@@ -3,8 +3,8 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161091
 - **RICE**: RMCS-I-3001
 - **Repos**: oracle-integration-cloud
-- **Status** (as of 2026-12-04): PR open; amended DM live on dev1 + test
-- **Plan**: none — driven by the Jira implementation-notes comment 996144
+- **Status**: CLOSED 2026-12-10 — Jira Done by QA (16:09 ET). Residuals: PR #1255 stays open and merges at PROD promotion (stack #1182, in order); TPZFMY01GV burned .3 remediation is a functional/RMCS decision (external); prod reconciliation diagnostic deferred until prod promotion; deeper linkage-arms rewrite is a follow-up PR; one-claim-per-RMA, recovery-sweep/burned-inventory runbook lines and ref-less WP_B2C confirmation are functional follow-ups. This file is now frozen.
+- **Plan**: [projects.RMCS-I-3001.OTCM-161091.plan](projects.RMCS-I-3001.OTCM-161091.plan.md) — archived from the Cursor plan at wrap-up, frozen. Driven by the Jira implementation-notes comment 996144
 
 ## Outcome
 
@@ -37,7 +37,7 @@
 - 2026-12-04, test, order-numbers (TRHX3FG14B, TRJY4X009S): v8 = 1 row (burned contract's .3 "U"), v9 = 0 rows, amended = byte-identical to v9.
 - 2026-12-04, test, window Dec 1-5: v9 = 174 rows clean (no ORA-01722). Amended = BYTE-IDENTICAL (differ 174/174, 0 value diffs).
 - 2026-12-04, dev1, window: 0 rows. The 9 dev1 case orders no longer exist (pod refreshed; 7 headers/30d).
-- Jira evidence comment: draft at tickets/OTCM-161091/comment_draft_replacement_linkage_evidence.md — not yet posted.
+- Jira evidence comment: 999832 posted 2026-12-10 with 12 attachments (reproduction-set zip, CloudWatch pulls, run logs). Superseded local draft: tickets/OTCM-161091/comment_draft_replacement_linkage_evidence.md.
 
 ## Test data
 
@@ -47,17 +47,18 @@
 
 ## Open items
 
-- Jira evidence comment — draft ready; posting needs the user's word.
-- E2E on TEST (AC6) — blocked on functional creating the fresh warranty order + replacement (Aruna).
-- TPZFMY01GV burned .3 remediation — functional/RMCS decision (Aruna).
-- Exchange-order PoD gap (new FSD scope, Aruna's return-flow table 2026-12-04): exchange lines on WP_B2C_RETURN orders create their own contracts but get no PoD. Root cause verified on TEST 2026-12-04: the DM gates every arm on order_type_rules (4 forward types only). TRHMP8008C-type warranty replacements would recognize on both the original .3 (this fix) and their own contract — pending Aruna confirm. 8-question functional set drafted 2026-12-04 (scope 5-vs-6 line types, double recognition, expedite first-delivered population, warranty-on-exchange, WP_B2B_RETURN, test data, backfill). Needs its own Jira ticket once answered.
-- Prod reconciliation diagnostic (future-dated .3 x earlier replacement deliveries) pre/post prod deploy. TEST reference: 11 future-dated loads, all traced to manual order-scoped runs.
-- Deeper linkage-arms rewrite — follow-up PR (user decision 2026-12-04).
-- _5 one-claim-per-RMA functional follow-up; recovery-sweep + burned-inventory runbook lines; ref-less WP_B2C functional confirmation.
+All resolved or residual at closure (2026-12-10):
+
+- Jira evidence comment — RESOLVED: posted as comment 999832 with 12 attachments (2026-12-10).
+- E2E on TEST (AC6) — CLOSED BY QA: the ticket went Done on the posted evidence (999832 here; 999857 on OTCM-161322 for the replacement-side runs).
+- TPZFMY01GV burned .3 remediation — EXTERNAL: functional/RMCS decision (Aruna).
+- Exchange-order PoD gap — RESOLVED: became OTCM-161322 (shipped, Done 2026-12-10).
+- Prod reconciliation diagnostic — DEFERRED until prod promotion. TEST reference: 11 future-dated loads, all traced to manual order-scoped runs.
+- Deeper linkage-arms rewrite — FOLLOW-UP PR (user decision 2026-12-04).
+- _5 one-claim-per-RMA functional follow-up; recovery-sweep + burned-inventory runbook lines; ref-less WP_B2C functional confirmation — EXTERNAL follow-ups.
 
 ## Artifacts
 
 - FSD: RMCS-I-3001 Proof of delivery upload in RMCS - FBDI Approach (Drive, synced 2026-12-04) — warranty DEFERRED bullet + return-flow order/line-type table (Aruna 2026-12-04, exchange scope).
 - Stack: #1105 ← #1141 ← #1181 ← #1184 ← #1211 ← #1246 ← #1255 (this PR).
-- Review scratch: /tmp/pr1255_review/ and /tmp/otcm161091_review/ — pending wrap-up deletion.
 - Triage audit trail: oracle-integration-cloud/tmp/pr1255_review/triage_plan.yaml (repo tmp, ignored).

@@ -3,8 +3,8 @@
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
 - **Repos**: oracle-integration-cloud
-- **Status** (as of 2026-12-07): PR #1257 updated with the QC-guard hardening (880d23f0); QA evidence complete on TEST/dev1 (comment 996867, v2 drafted); hardening refresh posted (comment 997050); final DM (101,479 B) live + byte-verified on dev1 + TEST
-- **Plan**: oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored)
+- **Status**: CLOSED 2026-12-10 — Jira Done by QA (16:09 ET). Residuals: PR #1257 stays open and merges at PROD promotion (stack #1182, in order); TR9EEC01ZF emits its PoD rows once functional completes its pickup task (external); playground TMP_LM* cleanup deferred, separate confirmation. This file is now frozen.
+- **Plan**: [projects.RMCS-I-3001.OTCM-161322.plan](projects.RMCS-I-3001.OTCM-161322.plan.md) — frozen; triage audit trail at oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored)
 
 ## Outcome
 
@@ -47,8 +47,7 @@
 - Probe suite on the final text: main arm 20 rows, covered chain 329 rows (3/3 byte-stable), warranty 8 pod + 2 U rows, expedite clean zero; trap probes: mixed → ORA-01722, NULL-mixed → ORA-01722, homogeneous → pass, incomplete → silent, canceled-mixed → pass with the live member's type.
 - 2026-12-05/06, TEST + dev1, QA runs through the production entry points: S1 (10 exchange orders) 19 sublines CREATE_ASE_PROCESSED, ESS 128324760; S2 (2 warranty fixtures) 8 sublines CREATE_ASE_PROCESSED + 2 U rows UPDATE_PROCESSED (end 2027-12-04), ESS 128327386; S3 exact re-run 0 rows (idempotent); S4 controls 0; S5 dev1 clean; CC order-scoped RMCS-I-3003 for TP46T5G015 (ESS 128327474/128327477, 6 contract lines PROCESSED); S6 expedite PoD 3 sublines CREATE_ASE_PROCESSED, ESS 128327536.
 - 2026-12-07, post-hardening refresh (880d23f0, 101,479 B): collision probe zero cross-type order numbers on TEST + dev1 at verification time; guard-chain A/B (verbatim `order_type_rules`→`qc_fail_replacements`, c883169e vs hardened) TEST 14≡14 / dev1 3≡3, 0 old-only / 0 new-only / 0 value-diffs; Jira refresh comment 997050.
-- Evidence pack: tickets/OTCM-161322/evidence_pack/run_20261205/ (payloads, traces, ESS jsons, q0–q18, report extracts). Jira evidence comment: 996867 posted 2026-12-05; v2 draft (adds CC/S6/CPU) at oracle-integration-cloud/tmp/otcm161322_qa_evidence_comment.md.
-- Master evidence file: /tmp/otcm161322_r2/evidence.md (scratch).
+- Evidence pack: tickets/OTCM-161322/evidence_pack/run_20261205/ (payloads, traces, ESS jsons, q0–q18, report extracts) + otcm161322_reproduction_set.zip. Jira evidence comments: 996867 (v1, 2026-12-05) and 999857 (v2, 2026-12-10, 19 attachments).
 
 ## Test data
 
@@ -59,14 +58,16 @@
 
 ## Open items
 
-- QA comment v2 — drafted (adds CC/S6/CPU; AC3/AC4 boundaries closed); posting decision (edit 996867 vs follow-up) and the attachment uploads (13 files from the evidence pack) are the user's.
-- Aruna reply — drafted and adversarially reviewed (3003 done; CPU findings; her 11 orders processed 2026-12-05); user to send.
-- TR9EEC01ZF — emits its PoD rows once functional completes its "Pending Customer Pick Up" task.
-- Playground cleanup: two TMP_LM* TEST catalog objects — after QA, separate confirmation.
-- PR review → merge → prod promotion (stack promotes in order).
+All resolved or residual at closure (2026-12-10):
+
+- QA comment v2 — RESOLVED: posted as comment 999857 with 19 attachments (2026-12-10).
+- Aruna reply — drafted and adversarially reviewed (3003 done; CPU findings; her 11 orders processed 2026-12-05); user to send if still needed. QA closed the ticket on the posted evidence.
+- TR9EEC01ZF — EXTERNAL: emits its PoD rows once functional completes its "Pending Customer Pick Up" task.
+- Playground cleanup — DEFERRED: two TMP_LM* TEST catalog objects, separate confirmation.
+- PR review → merge → prod promotion — RESIDUAL: PR #1257 open, merges at PROD promotion (stack #1182, in order).
 
 ## Artifacts
 
 - FSD: RMCS-I-3001 Proof of delivery upload in RMCS - FBDI Approach (Drive, return-flow order/line-type table, Aruna 2026-12-04).
 - Stack: #1105 ← #1141 ← #1181 ← #1184 ← #1211 ← #1246 ← #1255 ← #1257 (this PR).
-- Triage plan + review audit trail: oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored); round-2/3 panel reports in /tmp/otcm161322_r2|_r3 (scratch).
+- Triage plan + review audit trail: oracle-integration-cloud/tmp/otcm161322_review_triage_plan.yaml (repo tmp, ignored).

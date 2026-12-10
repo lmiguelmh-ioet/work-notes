@@ -21,15 +21,15 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 ## OTCM-161322 – RMCS-I-3001: PoD for exchange lines on WP_B2C_RETURN orders (6 FSD return-flow pairs)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161322
 - **RICE**: RMCS-I-3001
-- **Dates**: 2026-12-04 → —
-- **Outcome**: PR #1257 open (stacked on #1255): exchange lines on WP_B2C_RETURN orders get PoD on their own contracts; QA evidence complete on TEST/dev1 (comment 996867 — 19 exchange + 10 warranty + 3 expedite PoD rows loaded, all ACs verified; v2 drafted).
+- **Dates**: 2026-12-04 → 2026-12-10
+- **Outcome**: Done 2026-12-10 — exchange lines on WP_B2C_RETURN orders get PoD on their own contracts (six FSD return-flow pairs). QA Run Evidence comments 996867 + 999857 (19 exchange + 10 warranty + 3 expedite PoD rows loaded on TEST, all ACs verified). PR #1257 (stacked on #1255, stack #1182) stays open and merges at PROD promotion.
 - **Notes**: [projects.RMCS-I-3001.OTCM-161322](projects.RMCS-I-3001.OTCM-161322.md)
 
 ## OTCM-161091 – RMCS-I-3001: PoD warranty-replacement linkage re-key + contract-end EFF at replacement delivery
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161091
 - **RICE**: RMCS-I-3001
-- **Dates**: 2026-12-03 → —
-- **Outcome**: The PoD report now finds warranty replacements on live orders (was keyed on the dead REFERENCE_LINE_ID); amended DM live on dev1 + test with byte-identical regression.
+- **Dates**: 2026-12-03 → 2026-12-10
+- **Outcome**: Done 2026-12-10 — the PoD report finds warranty replacements on live orders (was keyed on the dead REFERENCE_LINE_ID); contract-end EFF moves to replacement delivery. QA Run Evidence comment 999832 + 12 attachments. PR #1255 (stack #1182) stays open and merges at PROD promotion.
 - **Notes**: [projects.RMCS-I-3001.OTCM-161091](projects.RMCS-I-3001.OTCM-161091.md)
 
 ## OTCM-160640 – RMCS-I-3001: Sub-day PoD window parameters (time-capable DM masks + ISO monocle format)
@@ -78,7 +78,7 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158442
 - **RICE**: — (no RICE; OIC track of the MCP epic OTCM-158710)
 - **Dates**: 2026-11-18 → —
-- **Outcome**: In flight — plan rows 1–9 shipped: #21/#22/#31 merged; stack #39 open seven deep (#24 → … → #42); live E2E green 2026-11-30 (per-user client on oictest2). Security-alignment followups started: PR A #43 open, B/C/D queued. Row 10 waits on the live S2 probe.
+- **Outcome**: In QA — plan rows 1–9 shipped: the full implementation stack (#24 → #35 → #37 → #38 → #40 → #41 → #42) + #21/#22/#31 merged to main by 2026-12-07; **vstage6 deployed 2026-12-10** carrying #45 (dev/stage → registered `oictest2_mcp_test` client; ott/prod placeholder). Live per-user OIC login flow passed on stage with real oictest2 reads as the caller's identity; evidence comment drafted, ready to post. Surfaced one infra boundary (multi-pod, no LB affinity vs memory-only stores) — new ticket to draft. Security: PRs A #43, B #44 open (drafts); C/D queued. Row 10 waits on the live S2 probe.
 - **Notes**: [projects.OTCM-158442](projects.OTCM-158442.md)
 
 ## OTCM-138123 – WMS-I-1005: pick-confirmation idempotency + transaction_failures replay
