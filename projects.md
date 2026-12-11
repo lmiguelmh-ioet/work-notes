@@ -14,8 +14,8 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 ## OTCM-161531 – OM-I-3015: skip SF orders for EasyPost tracking numbers and purge their table rows
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161531
 - **RICE**: OM-I-3015
-- **Dates**: 2026-12-07 → —
-- **Outcome**: SF orders no longer get tracking references (PRs #3036 + #3037, live on prod v1.0.51); the prod table is cleaned — 146,389 SF rows deleted, zero failures, 11 OMG rows untouched. PR #3042 (stale-PENDING skip) open.
+- **Dates**: 2026-12-07 → 2026-12-11
+- **Outcome**: Done 2026-12-11 — SF orders no longer get tracking references (#3036) and the prod table is cleaned (#3037): 146,389 SF rows deleted, zero failures, verified all-OMG again four days later. VEHO→Veho mapping live (#3044). Follow-ups: #3078 route drop and #3042 stale-PENDING skip in review; 2 Veho FAILED records await re-drive.
 - **Notes**: [projects.OM-I-3015.OTCM-161531](projects.OM-I-3015.OTCM-161531.md)
 
 ## OTCM-161322 – RMCS-I-3001: PoD for exchange lines on WP_B2C_RETURN orders (6 FSD return-flow pairs)
@@ -77,8 +77,8 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 ## OTCM-158442 – OIC MCP server in monocle-mcp (read-only tools + Okta login)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-158442
 - **RICE**: — (no RICE; OIC track of the MCP epic OTCM-158710)
-- **Dates**: 2026-11-18 → —
-- **Outcome**: In QA — plan rows 1–9 shipped: the full implementation stack (#24 → #35 → #37 → #38 → #40 → #41 → #42) + #21/#22/#31 merged to main by 2026-12-07; **vstage6 deployed 2026-12-10** carrying #45 (dev/stage → registered `oictest2_mcp_test` client; ott/prod placeholder). Live per-user OIC login flow passed on stage with real oictest2 reads as the caller's identity; evidence comment drafted, ready to post. Surfaced one infra boundary (multi-pod, no LB affinity vs memory-only stores) — new ticket to draft. Security: PRs A #43, B #44 open (drafts); C/D queued. Row 10 waits on the live S2 probe.
+- **Dates**: 2026-11-18 → 2026-12-08 (Done); follow-ups open
+- **Outcome**: Done 2026-12-08 (QA pass) — **vstage6 live on stage** with the per-user Okta (IDCS + PKCE) login flow and the 7 read-only OIC tools. Open follow-ups: QA evidence comment still unposted (4 of 7 tools lack live evidence); pod-affinity fix filed as OTCM-162010 (To Do); security PRs A #43 / B #44 open as drafts (flagged: they carry OTCM-161503's scope); C/D queued; row 10 waits on the live S2 probe. 2026-12-11: epic tech-plan review for Gabriel (3-agent adversarial panel) — OTCM-158710's plan matches the build; the unshipped pod-affinity hash is the one divergence and gates prod OIC enablement.
 - **Notes**: [projects.OTCM-158442](projects.OTCM-158442.md)
 
 ## OTCM-138123 – WMS-I-1005: pick-confirmation idempotency + transaction_failures replay
