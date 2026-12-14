@@ -347,246 +347,168 @@ from WP_PAAS.WP_INT_GENERIC_REPORT_PARAM;
 
 ## Team
 
-- proyecto
-	- Dan Morel (WP - principal engineer)
-	- Gabriel Viera
-- Me:
-	- bienvenid@
-	- soy Luis Miguel de Peru
-	- vengo trabajando desde 06 de enero de este año en IOET
-	- como dijeron todos es un team muy dispuesto a ayudarte
-	- y estamos aquí dispuestos a ayudarte
-
-![](assets/Pasted%20image%2020260706104304.png)
-
-Astrid:
-- in charge of all WP's PMs
-- 2017 IOET 2021 WP
+### Astrid (2017-)
+- In charge of all WP's PMs
+- 2017 IOET, 2021 WP
 - "al cliente vamos con soluciones"
 - 3 proyectos diferentes
-Emilio:
-- PM / BA / in charge of some PMs
+
+### Jerson Morocho (2020-)
+- Senior Software Engineer
+- jerson.morocho@ioet.com
+- https://www.linkedin.com/in/thegreatyamori/
+- 08/2020 IOET, desde 2021 en WP
+- Loja, Ecuador
+- Started the team with Gabo and Emi
+- twitter: https://twitter.com/thegreatyamori
+
+### Emilio López (2021-)
+- Senior PM/BA - in charge of some PMs
+- emilio.lopez@ioet.com
+- https://www.linkedin.com/in/emilio-l%C3%B3pez-48a769129
 - 2021 IOET
-- different projects from WP
-Gabriel: 
-- Tech lead/Operation lead
-- 2021/08 IOET
-- 5 years in IOET siempre en WP
-- antes de IOET con WP trabajaron:
-	- 3 consultoras (PWC, Peloton, ..., Deloitte)
-Ariel:
-- Developer
-- 09/2022 IOET + WP
-- Argentina
-Jerson: 
-- Developer
-- 08/2020 IOET y desde 2021 en WP 
-- They started the team with Gabo and Emi
-- Ecuador, Loja
-Johnny: 
-- developer
-- started 
-- Loja
-- 09/2025 IOET
-Marcos: 2025-MAR
-- dev
-- 01/2025 WP
-- Ecuador
-Michael: 4 years
-- 01-08?/2022
-- Quito, Ecuador
-Miguel:
-- dev
-- 01-06?/2023 WP/IOET
-- Ecuador
-Josué:
-- Yos Yoshua 
+- Different projects from WP
+
+### Gabriel Viera (2021-)
+- Senior Software Engineer - Tech lead / Operation lead
+- gabriel.viera@ioet.com
+- https://www.linkedin.com/in/gabriel-viera/
+- 08/2021 IOET, siempre en WP
+- Antes de IOET, WP trabajaba con 3 consultoras (PWC, Peloton, ..., Deloitte)
+- twitter: https://twitter.com/Gabriel62363152
+
+### Josué Cando (2022-)
+- Senior Software Engineer
+- josue.cando@ioet.com
+- https://linkedin.com/in/josueob
 - ¿01-06?/2022 IOET
 - Quito, Ecuador
-Fabiola:
-- QA
-- Guayaquil, Ecuador
-Kaio:
-- QA 
-- ~2023
+- Yos Yoshua
+
+### Michael Guanoluisa (2022-)
+- Software Engineer
+- michael.guanoluisa@ioet.com
+- https://www.linkedin.com/in/michael-guanoluisa-96a723204/
+- ¿01-08?/2022 IOET
+- Quito, Ecuador
+- facebook: https://www.facebook.com/michael.guanoluisaquiroz
+
+### Ariel Sperduti (2022-)
+- Senior Software Engineer
+- ariel.sperduti@ioet.com
+- https://www.linkedin.com/in/arielsperduti/
+- 09/2022 IOET + WP
+- Argentina
+
+### Miguel Muñoz (2023-)
+- Software Engineer
+- miguel.munoz@ioet.com
+- https://www.linkedin.com/in/jos%C3%A9-mu%C3%B1oz-49b295a3/
+- ¿01-06?/2023 WP/IOET
+- Ecuador
+
+### Kaio Amaral (2023-)
+- QA Engineer
+- kaio.amaral@ioet.com
+- ~2023 IOET
 - Brazil
-Rocio:
-- works for WP (business analyst)
+
+### Fabiola Briones (?-)
+- Senior QA Engineer
+- fabiola.briones@ioet.com
+- ? IOET
+- Guayaquil, Ecuador
+
+### Guillermo (2025-)
+- 2025/01 IOET (1.5 years)
+- 06/2026?
+- Chile
+- 5-6 years experience
+
+### Marcos Hernández (2025-)
+- Software Engineer
+- marcos.hernandez@ioet.com
+- https://www.linkedin.com/in/marcos-hernandez-896b11185/
+- 01/2025 WP
+- 2025-MAR
+- Ecuador
+- "but I like throwing fuel on the fire"
+
+### Rocio Fabrykant (2025-)
+- Oracle Specialist - business analyst for WP
+- rocio.fabrykant@ioet.com
 - 2025
-- Argentina, Buenos Aires
+- Buenos Aires, Argentina
 - 4 years with Oracle
-- she can give us permission to roles
-- she can send Oracle questions
-Justo: 
-- dev
-- 12/2025
-Leonor (05/2026)
+- She can give us permission to roles
+- She can send Oracle questions
+
+### Johnny Coral (2025-)
+- Junior Software Engineer
+- johnny.coral@ioet.com
+- https://www.linkedin.com/in/johnny-coral/
+- 09/2025 IOET
+- Loja, Ecuador
+
+### Justo Rivera (2025-)
+- Senior Software Engineer
+- justo.rivera@ioet.com
+- 12/2025 IOET
+
+### Leonor (2026-)
 - dev
 - 05/2026
 - Paraguay
-- comes from Kyzen
-Guillermo (06/2026?)
-- Chile
-- IOET 2025/01 (1.5 years)
-- 5-6 years experience
-Jefferson de la Cruz (24/08/26)
-- ![](assets/Pasted%20image%2020260824104720.png)
-- IOET
-- 1 año en IOET 
-- 18 años desarrolador
-- arquitectura
-Agustin Frire (24/08/26)
-- ![](assets/Pasted%20image%2020260824104709.png)
+- Comes from Kyzen
+
+### Agustin Freire (2026-)
+- 24/08/26
 - 3 meses IOET
 - Argentina
-Norma Pineda (26/10/26)
+- ![](assets/Pasted%20image%2020260824104709.png)
+
+### Norma Pineda (2026-)
 - Oracle specialist
+- 26/10/26
 - ?
-Maximiliano (10/11/26)
-- Norma's friend
+
+### Maximiliano Zuccarino (2026-)
 - Oracle specialist
+- 10/11/26
 - Argentina
-- ?
+- Norma's friend
 
+### Pablo Encalada (2026-)
+- dev engineer
+- 14/12/26
+- Ecuador
 
-### top performers
-- 1 Ariel - bueno técnicamente
-	- gano quien saca la mayor cantidad de ticket que parece un bot
-- Josue - responsable + metódico
-- Miguel - bueno entender contexto de negocio - comunicación - proactivo
-- Gabriel - lead + capex (threshold de story points)
+### Jefferson de la Cruz (2025-2026)
+- arquitectura
+- 18 años desarrollador
+- 1 año en IOET
+- 24/08/26 - ?/11/26
+- ![](assets/Pasted%20image%2020260824104720.png)
 
-### Emilio Lopez
-![Photo of manager](https://images7.bamboohr.com/23336/photos/40683-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
+### Dan Morel (Warby Parker)
+- Principal Engineer - client side, not IOET
 
-Emilio López
+### Top performers 2025 (pre-AI)
+1. Ariel - bueno técnicamente (ganó quien saca la mayor cantidad de tickets, "parece un bot")
+2. Josué - responsable + metódico
+3. Miguel - bueno entendiendo el contexto de negocio, comunicación, proactivo
+4. Gabriel - lead + capex (threshold de story points)
 
-- Senior PM/BA
-- [emilio.lopez@ioet.com](mailto:emilio.lopez@ioet.com)
-- [](mailto:emilio.lopez@ioet.com)[](https://ioet.bamboohr.com/self_onboarding/packet/www.linkedin.com/in/emilio-l%C3%B3pez-48a769129)
+### Me - welcome message
+- bienvenid@
+- soy Luis Miguel de Peru
+- vengo trabajando desde 06 de enero de este año en IOET
+- como dijeron todos es un team muy dispuesto a ayudarte
+- y estamos aquí dispuestos a ayudarte
 
-### Kaio Amaral
+![](assets/Pasted%20image%2020260706104304.png)
 
-![Team member photo](https://images7.bamboohr.com/23336/photos/40805-3-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Kaio Amaral
-
-- QA Engineer
-- [kaio.amaral@ioet.com](mailto:kaio.amaral@ioet.com)
-- [](mailto:kaio.amaral@ioet.com)
-
-### Fabiola Briones
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40671-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Fabiola Briones
-
-- Senior QA Engineer
-- [fabiola.briones@ioet.com](mailto:fabiola.briones@ioet.com)
-- [](mailto:fabiola.briones@ioet.com)
-
-### Josué Cando
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40681-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Josué Cando
-
-- Senior Software Engineer
-- [josue.cando@ioet.com](mailto:josue.cando@ioet.com)
-- [](mailto:josue.cando@ioet.com)[](https://linkedin.com/in/josueob)
-
-### Johnny Coral
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40909-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Johnny Coral
-
-- Junior Software Engineer
-- [johnny.coral@ioet.com](mailto:johnny.coral@ioet.com)
-- [](mailto:johnny.coral@ioet.com)[](https://www.linkedin.com/in/johnny-coral/)
-
-### Rocio Fabrykant
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40894-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Rocio Fabrykant
-
-- Oracle Specialist
-- [rocio.fabrykant@ioet.com](mailto:rocio.fabrykant@ioet.com)
-- [](mailto:rocio.fabrykant@ioet.com)
-
-### Michael Guanolisa
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40709-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Michael Guanoluisa
-
-- Software Engineer
-- [michael.guanoluisa@ioet.com](mailto:michael.guanoluisa@ioet.com)
-- [](mailto:michael.guanoluisa@ioet.com)[](https://www.linkedin.com/in/michael-guanoluisa-96a723204/)[](https://www.facebook.com/michael.guanoluisaquiroz)
-
-### Marcos Hernandez
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40859-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Marcos Hernández
-"but I like throwing fuel on the fire"
-- Software Engineer
-- [marcos.hernandez@ioet.com](mailto:marcos.hernandez@ioet.com)
-- [](mailto:marcos.hernandez@ioet.com)[](https://www.linkedin.com/in/marcos-hernandez-896b11185/)
-
-### Jerson Morocho
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40653-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Jerson Morocho
-
-- Senior Software Engineer
-- [jerson.morocho@ioet.com](mailto:jerson.morocho@ioet.com)
-- [](mailto:jerson.morocho@ioet.com)[](https://www.linkedin.com/in/thegreatyamori/)[](http://twitter.com/https://twitter.com/thegreatyamori)
-
-### Miguel Muñoz
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40824-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Miguel Muñoz
-
-- Software Engineer
-- [miguel.munoz@ioet.com](mailto:miguel.munoz@ioet.com)
-- [](mailto:miguel.munoz@ioet.com)[](https://www.linkedin.com/in/jos%C3%A9-mu%C3%B1oz-49b295a3/)
-
-### Justo Rivera
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40928-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Justo Rivera
-
-- Senior Software Engineer
-- [justo.rivera@ioet.com](mailto:justo.rivera@ioet.com)
-- [](mailto:justo.rivera@ioet.com)
-
-### Ariel Sperduti
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40809-1-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Ariel Sperduti
-
-- Senior Software Engineer
-- [ariel.sperduti@ioet.com](mailto:ariel.sperduti@ioet.com)
-- [](mailto:ariel.sperduti@ioet.com)[](https://www.linkedin.com/in/arielsperduti/)
-
-### Gabriel Viera
-
-![Team member photo](https://images7.bamboohr.com/23336/photos/40697-0-4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pbWFnZXM3LmJhbWJvb2hyLmNvbS8yMzMzNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3Nzk5NzE3fSwiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzAzOTE3Mjd9fX1dfQ__&Signature=AeziZv1IO6JSL2LwsHFzFxEGopUNB9~eGjFLjpCcQh8QwzsNmgt2lSvjQAGBoUU8oUHgaWyQL5q7vy~aYrnrlVOdreSgJ80bShfTK8P0jHGh-ThLk2VzSTdTirdtqPPSbQCoPHAf8WtXSclrkr14GrSj4gk9ZcSRapzsk5jtkkmyXa1KLWBlHq1dxYu1kSVox13KNFPM2bxg9P0JAtFWQH6Zgsz6QA0QFlRlgjwKoEkx3T9zv6uKC~oojp2GHUE7eR-cMMNVJdFW4N2d6b1IV-OVfmJs7klG~kgVlailu4olb5713iV4wYXX3a4CKBNEx58WtXAmF50k2lK3PkekYA__&Key-Pair-Id=APKAIZ7QQNDH4DJY7K4Q)
-
-Gabriel Viera
-
-- Senior Software Engineer
-- [gabriel.viera@ioet.com](mailto:gabriel.viera@ioet.com)
-- [](mailto:gabriel.viera@ioet.com)[](https://www.linkedin.com/in/gabriel-viera/)[](http://twitter.com/https://twitter.com/Gabriel62363152)
-
-
-![[Pasted image 20260107104332.png]]
+![](assets/Pasted%20image%2020260107104332.png)
 
 ## Annual review questions
 
