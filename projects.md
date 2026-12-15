@@ -11,6 +11,13 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OEH-98551 – WMS-I-1006: ship-confirm date clamp (planned ship after planned delivery)
+- **Ticket**: https://warbyparker.atlassian.net/browse/OEH-98551
+- **RICE**: WMS-I-1006
+- **Dates**: 2026-12-14 → —
+- **Outcome**: Clamp live in prod 2026-12-15 (v1.0.58, #3101). First stuck shipment SZG6MM64C8 replayed clean and its DLQ'd delivery event redriven; delivery date verified in Oracle. 14 stuck files remain on the same recipe.
+- **Notes**: [projects.WMS-I-1006.OEH-98551](projects.WMS-I-1006.OEH-98551.md)
+
 ## OTCM-161531 – OM-I-3015: skip SF orders for EasyPost tracking numbers and purge their table rows
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-161531
 - **RICE**: OM-I-3015
