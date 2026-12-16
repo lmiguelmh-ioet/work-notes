@@ -11,11 +11,18 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OTCM-151536 – Fusion SCM MCP: SCM tools on the one monocle-mcp server (8-PR series)
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-151536
+- **RICE**: — (MCP; epic OTCM-158710)
+- **Dates**: 2026-12-11 → —
+- **Outcome**: In flight — PR 1 open ([monocle-mcp#66](https://github.com/WarbyParker/monocle-mcp/pull/66)): `fusion_scm` config section with dev1 values; SCM ships as `scm_*` tools on the existing server with its own IDCS client/scope/session store.
+- **Notes**: [projects.fusion_scm_mcp.OTCM-151536](projects.fusion_scm_mcp.OTCM-151536.md)
+
 ## OEH-98551 – WMS-I-1006: ship-confirm date clamp (planned ship after planned delivery)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OEH-98551
 - **RICE**: WMS-I-1006
-- **Dates**: 2026-12-14 → —
-- **Outcome**: Clamp live in prod 2026-12-15 (v1.0.58, #3101). First stuck shipment SZG6MM64C8 replayed clean and its DLQ'd delivery event redriven; delivery date verified in Oracle. 14 stuck files remain on the same recipe.
+- **Dates**: 2026-12-14 → 2026-12-16
+- **Outcome**: Done 2026-12-16 — ticket Rejected. Clamp live in prod 2026-12-15 (v1.0.58, #3101). 35 stuck shipments reprocessed (15 original + 20 C4 pre-deploy), 11 delivery redrives verified in Oracle; 27 tickets consolidated and Rejected with evidence. Parked: 2+2 confirm-rejected/staged-line divergence (data fix, OEH-99260/99261) and 2 class-5 files; 17 BIP-outage tickets routed to the on-call week of 12-14 (Ariel).
 - **Notes**: [projects.WMS-I-1006.OEH-98551](projects.WMS-I-1006.OEH-98551.md)
 
 ## OTCM-161531 – OM-I-3015: skip SF orders for EasyPost tracking numbers and purge their table rows
