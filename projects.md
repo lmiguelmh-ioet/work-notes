@@ -11,6 +11,20 @@
 "Ser padre me ha enseñado que existe un nuevo sentido a la vida.
 Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 
+## OEH-99395 – OM-I-3015: retry transient EasyPost failures creating return trackers
+- **Ticket**: https://warbyparker.atlassian.net/browse/OEH-99395
+- **RICE**: OM-I-3015
+- **Dates**: 2026-12-17 → 2026-12-17
+- **Outcome**: Resolved 2026-12-17 — prod row repaired by hand (tracker trk_735e59a2… CREATED), then [#3109](https://github.com/WarbyParker/monocle_integrations/pull/3109) merged and deployed to prod as v1.0.60 (22:37 UTC) so transient create failures self-heal (3 attempts, 60s budget, 10s timeout).
+- **Notes**: [projects.OM-I-3015.OEH-99395](projects.OM-I-3015.OEH-99395.md)
+
+## OTCM-162010 – monocle-mcp: pod affinity + session sharing between pods
+- **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-162010
+- **RICE**: — (MCP; epic OTCM-158710)
+- **Dates**: 2026-12-10 → 2026-12-17
+- **Outcome**: Done 2026-12-17 — pod-affinity consistent hash (vstage7) plus pod-to-pod Oracle session sharing over STRICT mTLS (vstage17) merged to main and verified on stage. Scope change and both Run Evidence comments posted; QA closed the ticket.
+- **Notes**: [projects.OTCM-162010](projects.OTCM-162010.md)
+
 ## OTCM-151536 – Fusion SCM MCP: SCM tools on the one monocle-mcp server (8-PR series)
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-151536
 - **RICE**: — (MCP; epic OTCM-158710)
