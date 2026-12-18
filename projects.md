@@ -29,7 +29,7 @@ Que entre momentos dulces y salados, uno encuentra dicha y felicidad."
 - **Ticket**: https://warbyparker.atlassian.net/browse/OTCM-151536
 - **RICE**: — (MCP; epic OTCM-158710)
 - **Dates**: 2026-12-11 → —
-- **Outcome**: In flight — PR 1 open ([monocle-mcp#66](https://github.com/WarbyParker/monocle-mcp/pull/66)): `fusion_scm` config section with dev1 values; SCM ships as `scm_*` tools on the existing server with its own IDCS client/scope/session store.
+- **Outcome**: In flight — PRs 1–2 **merged** ([#66](https://github.com/WarbyParker/monocle-mcp/pull/66), [#72](https://github.com/WarbyParker/monocle-mcp/pull/72)); PRs 3–6 open ([#73](https://github.com/WarbyParker/monocle-mcp/pull/73) FusionClient, [#76](https://github.com/WarbyParker/monocle-mcp/pull/76) SCM OAuth pair, [#81](https://github.com/WarbyParker/monocle-mcp/pull/81) `scm_auth_status`, [#82](https://github.com/WarbyParker/monocle-mcp/pull/82) supplier + requisition read tools; stack #74). SCM ships as `scm_*` tools on the existing server with its own IDCS client/scope/session store.
 - **Notes**: [projects.fusion_scm_mcp.OTCM-151536](projects.fusion_scm_mcp.OTCM-151536.md)
 
 ## OEH-98551 – WMS-I-1006: ship-confirm date clamp (planned ship after planned delivery)
